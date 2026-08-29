@@ -2,7 +2,7 @@
 
 > Trustworthy software · evidence provenance · temporal validation · reproducible research systems
 
-This repository is a compact guide to selected research and technical work for a short supervisor conversation.
+This repository is a compact, screen-share-ready guide to selected research and technical work for PhD interviews.
 
 ## Selected Research
 
@@ -73,6 +73,6 @@ How can a multi-stage financial ML research system make timing, provenance, unce
 
 [GitHub: zhiheng-zhang-Mera](https://github.com/zhiheng-zhang-Mera)
 
-_Project classification:_ both featured repositories are individual research/software projects with repository history predominantly under Zhiheng Zhang's identity. Tool-assisted commits are separately attributed where present; the pages describe integration and research ownership rather than claiming unaided authorship of every line.
+## Scope
 
-_GitHub verification:_ repository visibility, featured branches, branch-head commits, and cited public files were checked on 2026-08-29. Implementation links are pinned to the audited commits.
+Both featured repositories are individual research/software projects with history predominantly under my identity. Tool-assisted commits are separately attributed where present. The pages describe research, integration, and validation ownership without claiming unaided authorship of every line. Evidence links are pinned to the reviewed source commits.
